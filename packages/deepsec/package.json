@@ -44,6 +44,6 @@
     "@deepsec/scanner": "workspace:*",
     "commander": "^13.0.0",
     "dotenv": "^16.4.0",
-    "esbuild": "^0.25.12"
+    "esbuild": "^0.28.1"
   }
 }
